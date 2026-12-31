@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Page Summarizer settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1>Page Summarizer</h1>
+    <p class="lead">Click the toolbar button on any page for a short summary. It uses your own AI provider account.</p>
+
+    <section>
+      <h2>Model provider</h2>
+      <label>Provider
+        <select id="provider"></select>
+      </label>
+      <label id="urlRow">Base URL
+        <input id="baseUrl" type="text" placeholder="http://localhost:11434/v1" autocomplete="off" spellcheck="false">
+      </label>
+      <label>API key <span id="keyHint" class="hint"></span>
+        <input id="apiKey" type="password" autocomplete="off" spellcheck="false">
+      </label>
+      <label>Model
+        <span class="row">
+          <input id="model" type="text" list="modelList" autocomplete="off" spellcheck="false">
+          <button type="button" id="loadModels" class="secondary">Load models</button>
+        </span>
+        <datalist id="modelList"></datalist>
+      </label>
+      <div id="modelMsg" class="hint"></div>
+    </section>
+
+    <section>
+      <h2>Explanations</h2>
+      <p class="hint">Each one becomes a collapsed section under the summary. Write the title and what the model should do. Add as many as you like.</p>
+      <div id="explanations"></div>
+      <div class="row">
+        <button type="button" id="addExplanation" class="secondary">+ Add explanation</button>
+        <button type="button" id="resetExplanations" class="link">Reset to default</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <label class="check"><input type="checkbox" id="consent">
+        <span>When I click the toolbar button, the text of the current page (and any text I have highlighted) is sent to the provider selected above, using my API key. My settings and keys stay on this device. Nothing is sent to the developer of this extension.</span>
+      </label>
+    </section>
+
+    <div class="row save">
+      <button type="button" id="save">Save</button>
+      <span id="msg" class="hint"></span>
+    </div>
+  </main>
+  <script src="providers.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

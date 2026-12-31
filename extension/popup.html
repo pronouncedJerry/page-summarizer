@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Summary</h1>
+    <span class="tools"><button id="gear" title="Settings" aria-label="Settings">⚙</button><button id="redo" title="Summarize again" aria-label="Summarize again">↻</button></span>
+  </header>
+  <div id="loading" class="loading" hidden><span class="spinner"></span>Reading the page…</div>
+  <div id="error" class="error" hidden></div>
+  <main id="out" hidden>
+    <ul id="bullets" class="bullets"></ul>
+    <div id="sections"></div>
+    <section class="ask">
+      <div id="thread" class="thread"></div>
+      <form id="askform">
+        <input id="askinput" type="text" placeholder="Ask a follow-up…" autocomplete="off">
+        <button id="askbtn" type="submit" aria-label="Send">↑</button>
+      </form>
+      <div id="selnote" class="selnote" hidden>Using your highlighted text</div>
+    </section>
+  </main>
+  <script src="providers.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
