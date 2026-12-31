@@ -80,7 +80,7 @@ const Providers = (() => {
   function blank() {
     const providers = {};
     for (const [k, v] of Object.entries(DEFAULTS)) providers[k] = { apiKey: "", model: v.model, baseUrl: v.baseUrl };
-    return { provider: "anthropic", providers, explanations: structuredClone(DEFAULT_EXPLANATIONS), consented: false };
+    return { provider: "anthropic", providers, explanations: structuredClone(DEFAULT_EXPLANATIONS), useSelection: true, consented: false };
   }
 
   async function loadSettings(storage) {
@@ -108,7 +108,7 @@ const Providers = (() => {
   // Why the current settings can't be used yet, or null if they're fine.
   function problem(s) {
     const c = activeConfig(s);
-    if (!s.consented) return "Review the privacy note and save your settings first.";
+    if (!s.consented) return "Tick “I understand” under “Before you start”, then save your settings.";
     if (s.provider !== "custom" && !c.apiKey) return `Add your ${DEFAULTS[s.provider].name} API key.`;
     if (!c.model) return "Choose a model.";
     if (s.provider === "custom" && !c.baseUrl) return "Enter the server's base URL.";

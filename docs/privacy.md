@@ -15,7 +15,7 @@ Nothing. The extension has no developer servers, no analytics, no accounts and n
 ## What leaves your device
 Only when you click the toolbar button or ask a follow-up question, the extension sends the following directly from your browser to the provider you selected in Settings (Anthropic, OpenAI, Google, or the custom server address you entered):
 - the text of the current page and its title,
-- any text you have highlighted,
+- any text you have highlighted, if the "Use highlighted text" setting is on (it is by default),
 - your follow-up questions and the earlier answers in that conversation,
 - your explanation instructions from Settings,
 - your API key, as the credential for that provider.

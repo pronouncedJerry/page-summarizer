@@ -79,7 +79,7 @@ $("save").addEventListener("click", async () => {
   stashProvider(shownProvider);
   const cleaned = explanations.filter((e) => e.label.trim() || e.instruction.trim());
   if (cleaned.some((e) => !e.label.trim() || !e.instruction.trim())) return say("Each explanation needs both a title and instructions.", true);
-  const next = { ...settings, provider: shownProvider, explanations: cleaned.map((e) => ({ id: e.id, label: e.label.trim(), instruction: e.instruction.trim() })), consented: $("consent").checked };
+  const next = { ...settings, useSelection: $("useSelection").checked, provider: shownProvider, explanations: cleaned.map((e) => ({ id: e.id, label: e.label.trim(), instruction: e.instruction.trim() })), consented: $("consent").checked };
   const bad = Providers.problem(next);
   if (bad) return say(bad, true);
   settings = next;
@@ -95,6 +95,7 @@ $("save").addEventListener("click", async () => {
   shownProvider = settings.provider;
   explanations = structuredClone(settings.explanations);
   $("consent").checked = !!settings.consented;
+  $("useSelection").checked = settings.useSelection !== false;
   fillProvider();
   renderExplanations();
 })();

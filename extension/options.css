@@ -30,3 +30,4 @@ button:disabled { opacity: .5; cursor: default; }
 .icon:hover:not(:disabled) { color: var(--fg); }
 .save { margin-top: 8px; }
 [hidden] { display: none !important; }
+.check .hint { display: block; margin-top: 4px; }
