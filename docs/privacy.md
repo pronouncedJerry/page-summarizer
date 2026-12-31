@@ -1,3 +1,8 @@
+---
+title: Page Summarizer Privacy Policy
+permalink: /privacy/
+---
+
 # Page Summarizer: Privacy Policy
 
 Last updated: 2026-12-31
