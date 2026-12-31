@@ -5,7 +5,9 @@
 - **Primary category:** Productivity
 - **Price:** Free
 - **Keywords (100 chars max):** summarize,summary,tldr,article,webpage,AI,Claude,OpenAI,Gemini,explain,reader
-- **Support URL / Privacy policy URL:** the GitHub Pages addresses of the app repo (fill in after the repo exists).
+- **Support URL:** https://pronouncedjerry.github.io/page-summarizer/
+- **Privacy policy URL:** https://pronouncedjerry.github.io/page-summarizer/privacy/
+- **Marketing URL (optional):** https://github.com/pronouncedJerry/page-summarizer
 
 ## Promotional text (170 chars)
 One click for a short summary of any page. Ask follow-up questions. Add your own "Explain like I'm…" sections. Works with Claude, OpenAI, Gemini or your own server.

@@ -2,7 +2,8 @@
 
 A Safari extension for macOS. Click the toolbar button for a short bullet summary of the page, collapsed "Explain like I'm…" sections you write yourself, and a follow-up question box. Bring your own key for Claude, OpenAI, Gemini, or any OpenAI-compatible server.
 
-- [Privacy policy](docs/privacy.md)
+- Mac App Store: coming soon <!-- replace with the App Store link once the listing is live -->
+- [Privacy policy](https://pronouncedjerry.github.io/page-summarizer/privacy/) and [support page](https://pronouncedjerry.github.io/page-summarizer/)
 - Source of the extension: `extension/` (Manifest V3 web extension, no build step, no dependencies)
 - App Store listing text and release checklist: `store/`
 
